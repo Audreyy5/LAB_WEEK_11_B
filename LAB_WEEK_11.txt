@@ -1,0 +1,60 @@
+Audrey Christabelle Hakim / 00000093142
+
+Answer these questions based on Part 3 of the tutorial:
+1. When a user takes a picture, that picture is stored in a path based on the given
+URI. In which part of the code handles this? (Copy that part of the code as the
+answer)
+
+fun getUriFromFile(file: File): Uri {
+        return FileProvider.getUriForFile(
+            context,
+            "com.example.lab_week_11_b.camera", // must match manifest authorities
+            file
+        )
+    }
+
+Karena ketika pengguna mengambil foto lewat camera intent, aplikasi mengirimkan URI tujuan ke kamera.
+Android Camera app akan menyimpan hasil foto langsung ke lokasi file yang sesuai dengan URI tersebut.
+Dan pembuat URI-nya adalah fungsi di atas, dialah yang menentukan path penyimpanannya.
+
+
+2. In your FileInfo.kt, there are 5 attributes. On the first attribute, what does the URI
+refer to? And on the fourth attribute, what does relativePath refer to?
+
+- uri adalah alamat unik yang menunjuk ke file gambar/video yang disimpan. URI ini biasanya dihasilkan oleh FileProvider, dan digunakan oleh camera intent untuk membaca/menulis file tersebut.  Jadi URI mengacu pada lokasi file di penyimpanan, dalam bentuk alamat yang aman (content://). URI ini memungkinkan aplikasi (dan kamera) mengakses file tanpa memberikan akses penuh ke seluruh storage.
+- relativePath adalah path folder penyimpanan relatif di dalam MediaStore / external storage. Ini menunjukkan folder tempat file disimpan (tanpa nama file). 
+
+3. [Bonus] Explain the chronological order from when a user takes a picture until
+the file is stored in the MediaStore.
+
+1) User menekan tombol “Take Photo”
+- Pada photo_button.setOnClickListener, aplikasi melakukan:
+- Menyetel isCapturingVideo = false
+- Mengecek permission penyimpanan
+- Lalu memanggil fungsi openImageCapture()
+2) Aplikasi membuat FileInfo dan URI untuk foto
+- generatePhotoUri() melakukan:
+- Membuat file kosong dengan nama unik (timestamp)
+- Memilih folder (relativePath)
+- Membuat URI dari file tersebut melalui FileProvider
+- Membungkus semua informasi dalam FileInfo
+3) Kamera dibuka oleh ActivityResultLauncher
+- takePictureLauncher.launch(photoInfo?.uri)
+Android membuka aplikasi kamera dan memberitahu kamera agar menyimpan hasil foto ke URI yang sudah dibuat sebelumnya.
+4) Pengguna mengambil gambar
+User menekan shutter di kamera → foto ditulis ke lokasi URI: content://com.example.lab_week_11_b.camera/...jpg
+5) Callback ActivityResult dijalankan
+Begitu kamera selesai, callback ini terpanggil: 
+registerForActivityResult(ActivityResultContracts.TakePicture()) {
+    providerFileManager.insertImageToStore(photoInfo)
+}
+Jika foto berhasil, aplikasi lanjut ke langkah berikut.
+6) Aplikasi memasukkan file ke MediaStore
+providerFileManager.insertImageToStore(photoInfo) melakukan hal-hal berikut:
+1. Menyiapkan metadata: displayName, mimeType, relativePath, waktu pembuatan
+2. Mengambil MediaStore collection (mis. MediaStore.Images.Media.EXTERNAL_CONTENT_URI)
+3. Menggunakan contentResolver.insert() untuk: Membuat entry baru di MediaStore, Mendapat URI baru untuk lokasi gambar di galeri
+4. Meng-copy data file mentah dari FileProvider → ke MediaStore
+5. Menandai file sebagai “complete”. Setelah proses ini selesai, gambar resmi muncul di Galeri/Photos.
+7) File tersimpan permanen di MediaStore
+- Aplikasi selesai menyimpan file dan Android akan menampilkannya sebagai media standar.
