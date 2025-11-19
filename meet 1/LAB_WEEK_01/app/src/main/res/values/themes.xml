@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- App Theme -->
+    <style name="Theme.MyFirstApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary color -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/purple_700</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+
+        <!-- ActionBar / Toolbar text color -->
+        <item name="android:textColorPrimary">@color/white</item>
+    </style>
+
+    <!-- Custom styles for widgets -->
+    <style name="text_display">
+        <item name="android:layout_margin">16dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="text_input">
+        <item name="android:layout_margin">12dp</item>
+    </style>
+
+    <style name="button">
+        <item name="android:layout_margin">12dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="screen_margin">
+        <item name="android:layout_margin">16dp</item>
+    </style>
+</resources>

@@ -1,0 +1,394 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:2:1-47:12
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/audreychristabelle/.gradle/caches/8.13/transforms/51a2fd26a4e4acbffa66ce17aa5279a3/transformed/viewbinding-8.12.3/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.13.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a52ae079e1930d1d72c384b111a1dd0f/transformed/material-1.13.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/95d8cb501b44da8452287b9717202f20/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a37bcf992a534218895609774ed6641d/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/af957d6d20a91c80e0191109c5254fb3/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:17:1-44:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/079dd4ed31f52d9ef86c5da5efebeafe/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4a4a8718a59ac36b3c449917a5c40891/transformed/play-services-location-21.3.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e229dd48778c56e1c02ab53f80a0e7fd/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.8.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6b7537ca4e19e27c5e54d28973ed219c/transformed/fragment-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/de5e21c9add64d3da62bfe7916f35f47/transformed/fragment-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f1856cf3d3ebf35d52d17612c8d42624/transformed/activity-ktx-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.11.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a2f58e16f5cc5b2a6a571c3ab48d1be3/transformed/activity-1.11.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/391912946ece4f639f61379400435359/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/859d9c8e21acebec367ad40b07708ad5/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6ec2e2a82afc5d38886449e4a329b9e8/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/bfb2960e90dca226a4a0c4451c39eef2/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/fdf265027996ee6980eb83909d286576/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/16b6b4f7e6d83bc047a17d10ab7d2669/transformed/recyclerview-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/78f88f97733950ba0db68d656f04907e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/b9b9c8aed49cc74f3e94d19a446eefcf/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/eac4caba7830167cef35d410b02d1ccc/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/dc68bf441d39fd62f01ea436186b67e4/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/961da4a503a88ece64249c7cb86813f5/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f41e37ce73e51cf3781507b60a2c22dc/transformed/graphics-shapes-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/680de00e58154bee58125cc906dd074b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/d65936e3e61686886de5b6b3c79dc98f/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0e689d4a377868a354113fe1d9314d21/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4227763788b7322ff33bb28d6607a568/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0a53c316b09619cd1704e6174701ba37/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/c900a1a1a4a5d8755f1ad57043b5a4b5/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/235daa6de26551c9b7191f051c6c468b/transformed/lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/be6c0f95746360d7d9c6f335ee8a7a63/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/cc0c30103cff082fba64282332b43e72/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6cedc6c70add062f1f1c444532632f36/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/43e639a315c930fef4cff65342fbf61f/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e8c45d85a2308194797cd79ef3763877/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/304fc6ecd95b8b2203ec07a6d70b037d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/c8e7ca6967f34751e84d2900686a9e0d/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/edc3fb5fb26a90b9706598642a79bb4a/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/28674566f2beacb1ced5872edbe8b137/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/24a8446acbbf1f2623e0df845431e5e6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/83a521093f1b6f5042a2daa3edef26ca/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/bd9b2ddf4d9ecec627d7195104b97ff4/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:5:5-42:19
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:5:5-42:19
+MERGED from [com.google.android.material:material:1.13.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a52ae079e1930d1d72c384b111a1dd0f/transformed/material-1.13.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.13.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a52ae079e1930d1d72c384b111a1dd0f/transformed/material-1.13.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/95d8cb501b44da8452287b9717202f20/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/95d8cb501b44da8452287b9717202f20/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4a4a8718a59ac36b3c449917a5c40891/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4a4a8718a59ac36b3c449917a5c40891/transformed/play-services-location-21.3.0/AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e229dd48778c56e1c02ab53f80a0e7fd/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e229dd48778c56e1c02ab53f80a0e7fd/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/24a8446acbbf1f2623e0df845431e5e6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/24a8446acbbf1f2623e0df845431e5e6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:13:9-49
+	android:dataExtractionRules
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:7:9-65
+meta-data#com.google.android.geo.API_KEY
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:26:9-28:55
+	android:value
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:28:13-52
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:27:13-58
+activity#com.example.lab_week_07.MapsActivity
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:30:9-37:20
+	android:label
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:33:13-56
+	android:exported
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:32:13-36
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:31:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:34:13-36:94
+action#android.intent.action.MAIN
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:35:17-69
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:35:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:36:17-77
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:36:27-74
+activity#com.example.lab_week_07.MainActivity
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:38:9-41:20
+	android:exported
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:40:13-37
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:39:13-41
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:44:5-80
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:44:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:45:5-78
+	android:name
+		ADDED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml:45:22-76
+uses-sdk
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/audreychristabelle/.gradle/caches/8.13/transforms/51a2fd26a4e4acbffa66ce17aa5279a3/transformed/viewbinding-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.12.3] /Users/audreychristabelle/.gradle/caches/8.13/transforms/51a2fd26a4e4acbffa66ce17aa5279a3/transformed/viewbinding-8.12.3/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.13.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a52ae079e1930d1d72c384b111a1dd0f/transformed/material-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.13.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a52ae079e1930d1d72c384b111a1dd0f/transformed/material-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/95d8cb501b44da8452287b9717202f20/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/95d8cb501b44da8452287b9717202f20/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a37bcf992a534218895609774ed6641d/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a37bcf992a534218895609774ed6641d/transformed/appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/af957d6d20a91c80e0191109c5254fb3/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/af957d6d20a91c80e0191109c5254fb3/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/079dd4ed31f52d9ef86c5da5efebeafe/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/079dd4ed31f52d9ef86c5da5efebeafe/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4a4a8718a59ac36b3c449917a5c40891/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4a4a8718a59ac36b3c449917a5c40891/transformed/play-services-location-21.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e229dd48778c56e1c02ab53f80a0e7fd/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e229dd48778c56e1c02ab53f80a0e7fd/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.8.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6b7537ca4e19e27c5e54d28973ed219c/transformed/fragment-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6b7537ca4e19e27c5e54d28973ed219c/transformed/fragment-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/de5e21c9add64d3da62bfe7916f35f47/transformed/fragment-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/de5e21c9add64d3da62bfe7916f35f47/transformed/fragment-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f1856cf3d3ebf35d52d17612c8d42624/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f1856cf3d3ebf35d52d17612c8d42624/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a2f58e16f5cc5b2a6a571c3ab48d1be3/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/a2f58e16f5cc5b2a6a571c3ab48d1be3/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/391912946ece4f639f61379400435359/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/391912946ece4f639f61379400435359/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/859d9c8e21acebec367ad40b07708ad5/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/859d9c8e21acebec367ad40b07708ad5/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6ec2e2a82afc5d38886449e4a329b9e8/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6ec2e2a82afc5d38886449e4a329b9e8/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/bfb2960e90dca226a4a0c4451c39eef2/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/bfb2960e90dca226a4a0c4451c39eef2/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/fdf265027996ee6980eb83909d286576/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/fdf265027996ee6980eb83909d286576/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/16b6b4f7e6d83bc047a17d10ab7d2669/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/16b6b4f7e6d83bc047a17d10ab7d2669/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/78f88f97733950ba0db68d656f04907e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/78f88f97733950ba0db68d656f04907e/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/b9b9c8aed49cc74f3e94d19a446eefcf/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/b9b9c8aed49cc74f3e94d19a446eefcf/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/eac4caba7830167cef35d410b02d1ccc/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/eac4caba7830167cef35d410b02d1ccc/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/dc68bf441d39fd62f01ea436186b67e4/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/dc68bf441d39fd62f01ea436186b67e4/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/961da4a503a88ece64249c7cb86813f5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/961da4a503a88ece64249c7cb86813f5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f41e37ce73e51cf3781507b60a2c22dc/transformed/graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f41e37ce73e51cf3781507b60a2c22dc/transformed/graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/680de00e58154bee58125cc906dd074b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/680de00e58154bee58125cc906dd074b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/d65936e3e61686886de5b6b3c79dc98f/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/d65936e3e61686886de5b6b3c79dc98f/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0e689d4a377868a354113fe1d9314d21/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0e689d4a377868a354113fe1d9314d21/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4227763788b7322ff33bb28d6607a568/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/4227763788b7322ff33bb28d6607a568/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0a53c316b09619cd1704e6174701ba37/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0a53c316b09619cd1704e6174701ba37/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/c900a1a1a4a5d8755f1ad57043b5a4b5/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/c900a1a1a4a5d8755f1ad57043b5a4b5/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/235daa6de26551c9b7191f051c6c468b/transformed/lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/235daa6de26551c9b7191f051c6c468b/transformed/lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/be6c0f95746360d7d9c6f335ee8a7a63/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/be6c0f95746360d7d9c6f335ee8a7a63/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/cc0c30103cff082fba64282332b43e72/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/cc0c30103cff082fba64282332b43e72/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6cedc6c70add062f1f1c444532632f36/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/6cedc6c70add062f1f1c444532632f36/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/43e639a315c930fef4cff65342fbf61f/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/43e639a315c930fef4cff65342fbf61f/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e8c45d85a2308194797cd79ef3763877/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/e8c45d85a2308194797cd79ef3763877/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/304fc6ecd95b8b2203ec07a6d70b037d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/304fc6ecd95b8b2203ec07a6d70b037d/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/c8e7ca6967f34751e84d2900686a9e0d/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/c8e7ca6967f34751e84d2900686a9e0d/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/edc3fb5fb26a90b9706598642a79bb4a/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/edc3fb5fb26a90b9706598642a79bb4a/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/28674566f2beacb1ced5872edbe8b137/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/28674566f2beacb1ced5872edbe8b137/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/24a8446acbbf1f2623e0df845431e5e6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/24a8446acbbf1f2623e0df845431e5e6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/83a521093f1b6f5042a2daa3edef26ca/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/83a521093f1b6f5042a2daa3edef26ca/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/bd9b2ddf4d9ecec627d7195104b97ff4/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/bd9b2ddf4d9ecec627d7195104b97ff4/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/audreychristabelle/Downloads/MAP/LAB/meet 7/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:23:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:23:22-76
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:24:5-67
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:24:22-64
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:28:9-32
+queries
+ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:30:5-34:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:18.1.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/3e7bb3eb7b918ff1784179ef2426c33d/transformed/play-services-maps-18.1.0/AndroidManifest.xml:40:13-50
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/0873c23c593c8c9950b55899cc5d579e/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/5817bf90447bc57fda8992bd0489f383/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/audreychristabelle/.gradle/caches/8.13/transforms/9f995efd09bf3108c6062ebc7b2ca1df/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f7bded6ac45810ad29ccc4bbb55c981f/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.example.lab_week_07.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.lab_week_07.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f83463f50f5c724c446594164bdba738/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/audreychristabelle/.gradle/caches/8.13/transforms/1ccc1b304fb389be97cb2632523304aa/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/audreychristabelle/.gradle/caches/8.13/transforms/f21ceea5faf24da9dfc73f5c578d8065/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
