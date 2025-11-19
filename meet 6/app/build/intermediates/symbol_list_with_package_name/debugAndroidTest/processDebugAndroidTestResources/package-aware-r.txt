@@ -1,3 +1,0 @@
-com.example.lab_week_06.test
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme
